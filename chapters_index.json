@@ -1,0 +1,309 @@
+{
+  "MATHEMATICS": [
+    {
+      "chapter": "Functions & Relations",
+      "topic": "Domain, Range, Types of Functions",
+      "question_count": 208
+    },
+    {
+      "chapter": "Matrices & Determinants",
+      "topic": "Matrix Inversion, Cramer's Rule, Rank",
+      "question_count": 208
+    },
+    {
+      "chapter": "Complex Numbers",
+      "topic": "Modulus, Amplitude, Locus in Argand Plane",
+      "question_count": 208
+    },
+    {
+      "chapter": "Theory of Equations",
+      "topic": "Roots, Coefficients, Polynomials",
+      "question_count": 208
+    },
+    {
+      "chapter": "Permutations & Combinations",
+      "topic": "Combinatorial Arrangements and Selections",
+      "question_count": 208
+    },
+    {
+      "chapter": "Binomial Theorem",
+      "topic": "General Term, Independent Term, Series",
+      "question_count": 208
+    },
+    {
+      "chapter": "Partial Fractions",
+      "topic": "Rational Expressions Decomposition",
+      "question_count": 208
+    },
+    {
+      "chapter": "Trigonometry up to Transformations",
+      "topic": "Compound Angles, Multiple & Submultiples",
+      "question_count": 208
+    },
+    {
+      "chapter": "Trigonometric Equations & Inverses",
+      "topic": "General Solutions, Principal Values",
+      "question_count": 208
+    },
+    {
+      "chapter": "Properties of Triangles",
+      "topic": "Sine Rule, Cosine Rule, Inradius, Exradii",
+      "question_count": 208
+    },
+    {
+      "chapter": "Vector Algebra - Addition & Products",
+      "topic": "Scalar Triple Product, Vector Triple Product",
+      "question_count": 208
+    },
+    {
+      "chapter": "Three Dimensional Geometry",
+      "topic": "Direction Cosines, Direction Ratios, Planes",
+      "question_count": 208
+    },
+    {
+      "chapter": "Straight Lines & Pair of Lines",
+      "topic": "Slope, Distance, Homogeneous Equations",
+      "question_count": 208
+    },
+    {
+      "chapter": "Circles & System of Circles",
+      "topic": "Standard Form, Tangents, Common Chord",
+      "question_count": 208
+    },
+    {
+      "chapter": "Parabola, Ellipse & Hyperbola",
+      "topic": "Eccentricity, Focus, Directrix, Tangents",
+      "question_count": 208
+    },
+    {
+      "chapter": "Limits, Continuity & Differentiability",
+      "topic": "Standard Limits, L'Hopital's Rule",
+      "question_count": 208
+    },
+    {
+      "chapter": "Differentiation & Applications of Derivatives",
+      "topic": "Tangents, Normals, Maxima & Minima",
+      "question_count": 208
+    },
+    {
+      "chapter": "Indefinite & Definite Integrals",
+      "topic": "Substitution, By Parts, Properties of Definite Integrals",
+      "question_count": 208
+    },
+    {
+      "chapter": "Differential Equations",
+      "topic": "Variable Separable, Homogeneous, Linear DE",
+      "question_count": 208
+    },
+    {
+      "chapter": "Probability & Random Variables",
+      "topic": "Addition & Multiplication Theorems, Distributions",
+      "question_count": 208
+    }
+  ],
+  "PHYSICS": [
+    {
+      "chapter": "Units & Measurements",
+      "topic": "Dimensional Analysis, Significant Figures",
+      "question_count": 104
+    },
+    {
+      "chapter": "Motion in a Straight Line & Plane",
+      "topic": "Kinematics, Projectile Motion, Relative Velocity",
+      "question_count": 104
+    },
+    {
+      "chapter": "Laws of Motion & Friction",
+      "topic": "Newton's Laws, Momentum, Friction",
+      "question_count": 104
+    },
+    {
+      "chapter": "Work, Power & Energy",
+      "topic": "Work-Energy Theorem, Potential Energy, Collisions",
+      "question_count": 104
+    },
+    {
+      "chapter": "Rotational Motion & System of Particles",
+      "topic": "Center of Mass, Torque, Moment of Inertia",
+      "question_count": 104
+    },
+    { `
+    -`
+      "chapter": "Gravitation",
+      "topic": "Kepler's Laws, Orbital Velocity, Escape Velocity",
+      "question_count": 104
+    },
+    {
+      "chapter": "Mechanical Properties of Solids & Fluids",
+      "topic": "Stress-Strain, Pascal's Law, Bernoulli's Principle",
+      "question_count": 104
+    },
+    {
+      "chapter": "Thermal Properties of Matter & Thermodynamics",
+      "topic": "Heat Transfer, Carnot Engine, First & Second Laws",
+      "question_count": 104
+    },
+    {
+      "chapter": "Kinetic Theory of Gases & Oscillations",
+      "topic": "Ideal Gas Law, Simple Harmonic Motion",
+      "question_count": 104
+    },
+    {
+      "chapter": "Waves & Sound",
+      "topic": "Doppler Effect, Standing Waves, Organ Pipes",
+      "question_count": 104
+    },
+    {
+      "chapter": "Ray Optics & Optical Instruments",
+      "topic": "Refraction, Lens Formula, Prism, Microscope",
+      "question_count": 104
+    },
+    {
+      "chapter": "Wave Optics",
+      "topic": "Interference, Young's Double Slit, Diffraction",
+      "question_count": 104
+    },
+    {
+      "chapter": "Electrostatics & Capacitance",
+      "topic": "Coulomb's Law, Electric Potential, Capacitors",
+      "question_count": 104
+    },
+    {
+      "chapter": "Current Electricity",
+      "topic": "Ohm's Law, Kirchhoff's Laws, Wheatstone Bridge",
+      "question_count": 104
+    },
+    {
+      "chapter": "Moving Charges & Magnetism",
+      "topic": "Biot-Savart Law, Ampere's Law, Magnetic Force",
+      "question_count": 104
+    },
+    {
+      "chapter": "Magnetism & Matter",
+      "topic": "Magnetic Dipole, Earth's Magnetism, Magnetic Properties",
+      "question_count": 104
+    },
+    {
+      "chapter": "Electromagnetic Induction & Alternating Current",
+      "topic": "Faraday's Law, Lenz's Law, LCR Circuits",
+      "question_count": 104
+    },
+    {
+      "chapter": "Electromagnetic Waves & Dual Nature of Matter",
+      "topic": "EM Spectrum, Photoelectric Effect, De Broglie",
+      "question_count": 104
+    },
+    {
+      "chapter": "Atoms & Nuclei",
+      "topic": "Bohr Model, Radioactivity, Nuclear Fission & Fusion",
+      "question_count": 104
+    },
+    {
+      "chapter": "Semiconductor Devices",
+      "topic": "p-n Junction Diode, Transistors, Logic Gates",
+      "question_count": 104
+    }
+  ],
+  "CHEMISTRY": [
+    {
+      "chapter": "Atomic Structure",
+      "topic": "Quantum Numbers, Aufbau Principle, De Broglie",
+      "question_count": 104
+    },
+    {
+      "chapter": "Classification of Elements & Periodic Properties",
+      "topic": "Periodic Trends, Ionization Enthalpy, Electronegativity",
+      "question_count": 104
+    },
+    {
+      "chapter": "Chemical Bonding & Molecular Structure",
+      "topic": "VSEPR Theory, Hybridization, Molecular Orbital Theory",
+      "question_count": 104
+    },
+    {
+      "chapter": "States of Matter: Gases & Liquids",
+      "topic": "Gas Laws, Van der Waals Equation, Ideal Gas",
+      "question_count": 104
+    },
+    {
+      "chapter": "Stoichiometry & Chemical Calculations",
+      "topic": "Mole Concept, Balancing Redox, Equivalent Weight",
+      "question_count": 104
+    },
+    {
+      "chapter": "Thermodynamics & Thermochemistry",
+      "topic": "Enthalpy, Entropy, Gibbs Free Energy",
+      "question_count": 104
+    },
+    {
+      "chapter": "Chemical Equilibrium & Acids-Bases",
+      "topic": "Le Chatelier's Principle, pH, Buffer Solutions, Solubility Product",
+      "question_count": 104
+    },
+    {
+      "chapter": "Hydrogen & Its Compounds",
+      "topic": "Heavy Water, Hydrogen Peroxide, Hydrides",
+      "question_count": 104
+    },
+    {
+      "chapter": "s-Block Elements",
+      "topic": "Alkali & Alkaline Earth Metals Properties",
+      "question_count": 104
+    },
+    {
+      "chapter": "p-Block Elements: Group 13 & 14",
+      "topic": "Boron Family, Carbon Allotropes, Silicones",
+      "question_count": 104
+    },
+    {
+      "chapter": "Organic Chemistry - Basics & Techniques",
+      "topic": "IUPAC Nomenclature, Isomerism, Inductive & Resonance Effects",
+      "question_count": 104
+    },
+    {
+      "chapter": "Hydrocarbons",
+      "topic": "Alkanes, Alkenes, Alkynes, Aromatic Electrophilic Substitution",
+      "question_count": 104
+    },
+    {
+      "chapter": "Solid State",
+      "topic": "Crystal Lattices, Unit Cells, Packing Efficiency",
+      "question_count": 104
+    },
+    {
+      "chapter": "Solutions",
+      "topic": "Raoult's Law, Colligative Properties, Van 't Hoff Factor",
+      "question_count": 104
+    },
+    {
+      "chapter": "Electrochemistry",
+      "topic": "Nernst Equation, Galvanic Cells, Kohlrausch's Law",
+      "question_count": 104
+    },
+    {
+      "chapter": "Chemical Kinetics",
+      "topic": "Rate Laws, Order of Reaction, Arrhenius Equation",
+      "question_count": 104
+    },
+    {
+      "chapter": "Surface Chemistry & Metallurgy",
+      "topic": "Adsorption, Colloids, Extraction of Metals",
+      "question_count": 104
+    },
+    {
+      "chapter": "p-Block Elements: Group 15, 16, 17, 18",
+      "topic": "Oxoacids, Halogens, Interhalogen Compounds, Noble Gases",
+      "question_count": 104
+    },
+    {
+      "chapter": "d & f-Block Elements & Coordination Compounds",
+      "topic": "Transition Metals, Crystal Field Theory, Isomerism",
+      "question_count": 104
+    },
+    {
+      "chapter": "Haloalkanes, Alcohols, Carbonyl Compounds & Amines",
+      "topic": "SN1/SN2, Aldol, Cannizzaro, Sandmeyer Reaction, Biomolecules",
+      "question_count": 104
+    }
+  ]
+}

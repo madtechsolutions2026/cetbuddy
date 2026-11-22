@@ -1,0 +1,66 @@
+# ==========================================
+# CetBuddy Monorepo Root .gitignore
+# ==========================================
+
+# Dependencies
+node_modules/
+*/node_modules/
+*/*/node_modules/
+
+# Environment Variables & Secrets (CRITICAL)
+.env
+.env.*
+!.env.example
+!*/.env.example
+*.env
+backend/.env
+mobile/.env
+admin/.env
+
+# Keystores, Signing Keys, Certificates & Credentials
+*.jks
+*.keystore
+*.p8
+*.p12
+*.key
+*.pem
+*.cer
+*.crt
+*.mobileprovision
+
+# Build Outputs & Bundles
+dist/
+*/dist/
+build/
+*/build/
+.expo/
+*/.expo/
+web-build/
+*/web-build/
+*.tsbuildinfo
+
+# Local Databases, Fallback Storage & Backups
+*.sql
+*.sqlite
+*.sqlite3
+backend/src/db/embedded_data.json
+backups/
+mobile/.git_local_backup/
+
+# Large Binary Archives (Exceeds GitHub 100MB file limit)
+*.zip
+CetBuddy_PYQ/
+Watermarked_PDFs/
+
+# Debug Logs & Runtime
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Editor & OS Metadata
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
