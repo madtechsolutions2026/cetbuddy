@@ -3,6 +3,7 @@ const path = require('path');
 const mysql = require('mysql2/promise');
 const { query, isUsingFallback } = require('./db');
 const { seedInitial } = require('./seed_init');
+const { seedSampleData } = require('./seedSampleData');
 
 /**
  * Ensures the base MySQL tables from schema_base.sql exist on a fresh database
@@ -62,6 +63,8 @@ async function ensureBaseSchema() {
     console.log('[Schema] Users table is empty. Seeding baseline users, plans, and subjects...');
     await seedInitial({ skipInit: true });
   }
+
+  await seedSampleData();
 }
 
 module.exports = { ensureBaseSchema };
