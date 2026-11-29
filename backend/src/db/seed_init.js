@@ -110,9 +110,9 @@ async function seedInitial({ skipInit = false } = {}) {
     const existing = await query('SELECT id FROM users WHERE email = ?', [u.email]);
     if (existing.length === 0) {
       await query(
-        `INSERT INTO users (email, password_hash, full_name, phone, role, state_exam_preference, teacher_status, institute_name)
-         VALUES (?, ?, ?, ?, ?, ?, ?, ?)`,
-        [u.email, u.password_hash, u.full_name, u.phone, u.role, u.state_exam_preference || 'AP', u.teacher_status || 'APPROVED', u.institute_name || null]
+        `INSERT INTO users (email, password_hash, name, full_name, phone, role, state_exam, state_exam_preference, teacher_status, institute_name)
+         VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)`,
+        [u.email, u.password_hash, u.full_name, u.full_name, u.phone, u.role, u.state_exam || 'AP_EAPCET', u.state_exam_preference || 'AP', u.teacher_status || 'APPROVED', u.institute_name || null]
       );
       console.log(`  + Seeded user: ${u.email} (${u.role})`);
     } else {

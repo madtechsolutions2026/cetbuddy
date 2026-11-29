@@ -37,6 +37,26 @@ async function ensureBaseSchema() {
     }
   }
 
+  // Align users columns with backend auth controllers (name, nullable full_name, state_exam)
+  const userCols = await query('SHOW COLUMNS FROM users');
+  const colMap = new Map(userCols.map(c => [c.Field, c]));
+
+  if (!colMap.has('name')) {
+    await query('ALTER TABLE users ADD COLUMN name VARCHAR(190) NULL AFTER password_hash');
+    if (colMap.has('full_name')) {
+      await query('UPDATE users SET name = full_name WHERE name IS NULL');
+    }
+    console.log('[Schema] Added users.name column.');
+  }
+  if (colMap.has('full_name') && colMap.get('full_name').Null === 'NO') {
+    await query('ALTER TABLE users MODIFY COLUMN full_name VARCHAR(190) NULL');
+    console.log('[Schema] Made users.full_name nullable.');
+  }
+  if (!colMap.has('state_exam')) {
+    await query("ALTER TABLE users ADD COLUMN state_exam VARCHAR(40) NULL DEFAULT 'AP_EAPCET' AFTER role");
+    console.log('[Schema] Added users.state_exam column.');
+  }
+
   const [{ count }] = await query('SELECT COUNT(*) AS count FROM users');
   if (count === 0) {
     console.log('[Schema] Users table is empty. Seeding baseline users, plans, and subjects...');
