@@ -8,7 +8,7 @@
         "buildType": "apk"
       },
       "env": {
-        "EXPO_PUBLIC_API_URL": "http://192.168.29.78:5000/api"
+        "EXPO_PUBLIC_API_URL": "https://cetbuddy-backend-production.up.railway.app/api"
       }
     },
     "production": {
@@ -16,7 +16,7 @@
         "buildType": "app-bundle"
       },
       "env": {
-        "EXPO_PUBLIC_API_URL": "https://api.cetbuddy.com/api"
+        "EXPO_PUBLIC_API_URL": "https://cetbuddy-backend-production.up.railway.app/api"
       }
     }
   }

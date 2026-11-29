@@ -26,8 +26,8 @@ export const getApiBase = () => {
     return `http://${window.location.hostname}:5000/api`;
   }
 
-  // 5. Default for physical device testing / standalone Android APK on local Wi-Fi:
-  return 'http://192.168.29.78:5000/api';
+  // 5. Default for standalone Android APK / production Railway backend:
+  return 'https://cetbuddy-backend-production.up.railway.app/api';
 };
 
 export const getServerOrigin = () => getApiBase().replace(/\/api$/, '');
