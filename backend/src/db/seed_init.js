@@ -1,8 +1,10 @@
 const bcrypt = require('bcryptjs');
 const { initDatabase, query } = require('./db');
 
-async function seedInitial() {
-  await initDatabase();
+async function seedInitial({ skipInit = false } = {}) {
+  if (!skipInit) {
+    await initDatabase();
+  }
 
   console.log('[Seed] Seeding subscription plans...');
   const plans = [
@@ -119,10 +121,15 @@ async function seedInitial() {
   }
 
   console.log('[Seed] Initial baseline data successfully populated!');
-  process.exit(0);
 }
 
-seedInitial().catch(err => {
-  console.error('[Seed Error]:', err);
-  process.exit(1);
-});
+module.exports = { seedInitial };
+
+if (require.main === module) {
+  seedInitial()
+    .then(() => process.exit(0))
+    .catch(err => {
+      console.error('[Seed Error]:', err);
+      process.exit(1);
+    });
+}

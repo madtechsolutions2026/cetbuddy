@@ -41,6 +41,7 @@ web-build/
 
 # Local Databases, Fallback Storage & Backups
 *.sql
+!backend/src/db/schema_base.sql
 *.sqlite
 *.sqlite3
 backend/src/db/embedded_data.json

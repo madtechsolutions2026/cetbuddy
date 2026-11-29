@@ -38,11 +38,11 @@ function saveEmbeddedDb() {
 }
 
 async function initDatabase() {
-  const host = process.env.MYSQL_HOST || '127.0.0.1';
-  const user = process.env.MYSQL_USER || 'cetbuddy_app';
-  const password = process.env.MYSQL_PASSWORD || 'CetBuddy_Local_2026!';
-  const database = process.env.MYSQL_DATABASE || 'eapcet';
-  const port = parseInt(process.env.MYSQL_PORT || '3306', 10);
+  const host = process.env.MYSQL_HOST || process.env.MYSQLHOST || '127.0.0.1';
+  const user = process.env.MYSQL_USER || process.env.MYSQLUSER || 'cetbuddy_app';
+  const password = process.env.MYSQL_PASSWORD || process.env.MYSQLPASSWORD || 'CetBuddy_Local_2026!';
+  const database = process.env.MYSQL_DATABASE || process.env.MYSQLDATABASE || 'eapcet';
+  const port = parseInt(process.env.MYSQL_PORT || process.env.MYSQLPORT || '3306', 10);
 
 
   try {

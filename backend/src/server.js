@@ -6,6 +6,7 @@ const dotenv = require('dotenv');
 dotenv.config({ path: path.resolve(__dirname, '../.env') });
 
 const { initDatabase, query } = require('./db/db');
+const { ensureBaseSchema } = require('./db/ensureBaseSchema');
 const { runMigrations } = require('./db/migrations_features');
 
 const authRoutes = require('./routes/auth');
@@ -79,12 +80,13 @@ app.use((err, req, res, next) => {
 async function startServer() {
   try {
     await initDatabase();
+    await ensureBaseSchema();
     await runMigrations();
 
     const users = await query('SELECT COUNT(*) as count FROM users');
     console.log(`[Database] Connected to "eapcet" database. Active users count: ${users[0]?.count || 0}`);
 
-    const server = app.listen(PORT, () => {
+    const server = app.listen(PORT, '0.0.0.0', () => {
       console.log(`====================================================`);
       console.log(` CetBuddy Centralized Backend running on port ${PORT}`);
       console.log(` Local:   http://localhost:${PORT}/api`);
